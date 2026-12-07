@@ -200,8 +200,8 @@ sudo chown $(id -u):$(id -g) $HOME/.kube/config
 
 #Then you can join any number of worker nodes by running the following on each as root:
 
-#kubeadm join 102.130.122.60:6443 --token s3v1c6.dgufsxikpbn9kflf \
-        --discovery-token-ca-cert-hash sha256:b8c63b1aba43ba228c9eb63133df81632a07dc780a92ae2bc5ae101ada623e00
+#kubeadm join 172.31.27.72:6443 --token zq2bo0.rgpkw4gfvdesdfqz \
+        --discovery-token-ca-cert-hash sha256:d5f1f96ffd7d90ed906866e3f7d487f8117621b57f500a1b887d4710615cd968
 
 #You will see a kubeadm join at the end of the output. Copy and save it in some file. We will have to run this command on the worker node to allow it to join the cluster. If you forget to save it, or misplace it, you can also regenerate it using this command:
 

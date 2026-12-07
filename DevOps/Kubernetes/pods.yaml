@@ -28,7 +28,7 @@ kubectl create -f nginx-pod.yaml
 kubectl get pod
 kubectl get pod -o wide
 kubectl get pod nginx-pod -o yaml
-kubectl describe pod nginx-pod
+kubectl describe pod nginx-pod # this command show the events happend during pod creation.
 
 *******************************************************************
 

@@ -33,7 +33,7 @@ spec:
 # 2. Create and Display Deployment
 
 kubectl create -f nginx-deploy.yaml 
-kubectl get deploy -l app=nginx-deploy
+kubectl get deploy -l app=nginx-deploy # search the deployment object based on labels
 kubectl get rs -l app=nginx-deploy
 kubectl get po -l app=nginx-deploy
 kubectl describe deploy nginx-deploy

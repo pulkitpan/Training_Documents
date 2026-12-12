@@ -286,7 +286,7 @@ sudo kubeadm token create --print-join-command 	# To generate New Token along wi
 ###Only in Worker Nodes:
 #~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-kubeadm join 172.31.13.199:6443 --token x35pzw.euwgwrpe4cm1px0b \
-        --discovery-token-ca-cert-hash sha256:1e8e2ee7a39097864dc7c8742f3ea64a6413bdd44e67ef7533b0613af5048c60
+kubeadm join 172.31.22.180:6443 --token 4w0n3h.gtlpkf8vxoa6y169 \
+        --discovery-token-ca-cert-hash sha256:ffad0a2ccd4eb119740a907e129824b2e617145252c0952389cd2b449b681db1
 
 #~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~

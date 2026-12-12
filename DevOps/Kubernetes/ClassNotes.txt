@@ -527,7 +527,7 @@ Action Items:
 				Create a user in Kubernetes Master 
 				Grant Access to Kubectl
 				
-				Use Publish Over SSH Plugins to connect Kubernetes		
+				Use Publish Over SSH Plugins to connect Kubernetes master with jenkins_master		
 		
 		
 			
